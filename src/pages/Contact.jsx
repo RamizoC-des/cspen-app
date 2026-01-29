@@ -1,7 +1,7 @@
 import React from 'react';
 
 const Contact = () => {
-  return <div>Contact page</div>;
+  return <div>Hello I'm contact</div>;
 };
 
 export default Contact;

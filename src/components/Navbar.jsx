@@ -44,6 +44,16 @@ const Navbar = () => {
           >
             About
           </NavLink>
+
+          <NavLink
+            to="help"
+            className={({isActive}) =>
+              `${styles.navLink} ${isActive ? styles.activeLink : ''}`
+            }
+            onClick={closeMenu}
+          >
+            Help
+          </NavLink>
           <NavLink
             to="advocacy"
             className={({isActive}) =>

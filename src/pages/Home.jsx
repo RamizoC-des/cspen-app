@@ -1,6 +1,7 @@
 import React, {useState, useEffect, useRef} from 'react';
 import styles from './Home.module.css';
 import {Link} from 'react-router-dom';
+import {Pagination} from "@heroui/pagination";
 
 // Replace with your actual image paths
 import heroImage from '../assets/cspen.jpg';

@@ -1,0 +1,773 @@
+/* About.module.css - Using your exact colors */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Your exact colors */
+:root {
+  --primary-green: #0f6839;
+  --primary-red: #db2029;
+  --dark-green: #0a4d2a;
+  --light-green: #e8f5ee;
+  --white: #ffffff;
+  --black: #222222;
+  --gray: #666666;
+  --light-gray: #f5f5f5;
+}
+
+.container {
+  width: 100%;
+  overflow-x: hidden;
+  background: var(--white);
+  font-family: 'Poppins', sans-serif;
+  color: var(--black);
+}
+
+/* Hero Section */
+.heroSection {
+  min-height: 80vh;
+  background: linear-gradient(
+    135deg,
+    var(--primary-green) 0%,
+    var(--dark-green) 100%
+  );
+  padding: 5rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    circle at 30% 50%,
+    rgba(219, 32, 41, 0.1) 0%,
+    transparent 50%
+  );
+}
+
+.heroPattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.patternCircle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  animation: float 25s infinite linear;
+}
+
+.patternCircle:nth-child(1) {
+  width: 200px;
+  height: 200px;
+  top: 10%;
+  left: 10%;
+  animation-delay: 0s;
+  animation-duration: 20s;
+}
+
+.patternCircle:nth-child(2) {
+  width: 150px;
+  height: 150px;
+  top: 60%;
+  right: 15%;
+  animation-delay: 5s;
+  animation-duration: 25s;
+}
+
+.patternCircle:nth-child(3) {
+  width: 100px;
+  height: 100px;
+  bottom: 20%;
+  left: 20%;
+  animation-delay: 10s;
+  animation-duration: 30s;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(30px, 40px) rotate(120deg);
+  }
+  66% {
+    transform: translate(-20px, 60px) rotate(240deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+  }
+}
+
+.heroContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.heroText {
+  max-width: 800px;
+  margin-bottom: 4rem;
+}
+
+.heroTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 2rem;
+  letter-spacing: -0.5px;
+}
+
+.highlight {
+  color: var(--light-green);
+  display: block;
+}
+
+.redDot {
+  color: var(--primary-red);
+  display: inline-block;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.heroSubtitle {
+  font-size: 1.4rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.8;
+  max-width: 700px;
+}
+
+.heroStats {
+  display: flex;
+  gap: 4rem;
+  flex-wrap: wrap;
+  padding-top: 3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.statItem {
+  text-align: center;
+}
+
+.statNumber {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+
+.statLabel {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Mission Section */
+.missionSection {
+  padding: 6rem 2rem;
+  background: var(--light-gray);
+}
+
+.missionGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.missionCard,
+.visionCard {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 3rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--light-green);
+}
+
+.missionCard {
+  border-left: 5px solid var(--primary-green);
+}
+
+.visionCard {
+  border-left: 5px solid var(--primary-red);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.cardIcon {
+  font-size: 2.5rem;
+}
+
+.cardTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--dark-green);
+}
+
+.cardContent {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--gray);
+}
+
+/* Section Header Common */
+.sectionHeader {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+
+.sectionTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--dark-green);
+  margin-bottom: 1rem;
+}
+
+.sectionSubtitle {
+  font-size: 1.2rem;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+/* Work Section */
+.workSection {
+  padding: 6rem 2rem;
+  background: var(--white);
+}
+
+.workTimeline {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.workTimeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: var(--primary-green);
+}
+
+.timelineItem {
+  display: flex;
+  align-items: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.timelineItem:nth-child(odd) {
+  flex-direction: row-reverse;
+}
+
+.timelineIcon {
+  width: 80px;
+  height: 80px;
+  background: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  border: 3px solid var(--primary-green);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.timelineContent {
+  width: 45%;
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 2px solid var(--light-green);
+}
+
+.timelineItem:nth-child(even) .timelineContent {
+  margin-left: auto;
+}
+
+.timelineTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--dark-green);
+  margin-bottom: 1rem;
+}
+
+.timelineDescription {
+  color: var(--gray);
+  line-height: 1.7;
+}
+
+.timelineNumber {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 85px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--primary-red);
+  background: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: 2px solid var(--primary-red);
+}
+
+/* History Section */
+.historySection {
+  padding: 6rem 2rem;
+  background: var(--light-gray);
+}
+
+.timelineContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timelineContainer::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: var(--primary-green);
+}
+
+.timelineItem {
+  display: flex;
+  align-items: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.timelineYear {
+  width: 120px;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-red);
+  background: var(--white);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: 2px solid var(--primary-red);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.timelineAchievement {
+  width: 45%;
+  padding: 2rem;
+  background: var(--white);
+  border-radius: 12px;
+  border: 2px solid var(--light-green);
+  position: relative;
+  margin-left: auto;
+}
+
+.timelineItem:nth-child(even) .timelineAchievement {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.achievementDot {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: var(--primary-green);
+  border-radius: 50%;
+  border: 3px solid var(--white);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.timelineItem:nth-child(odd) .achievementDot {
+  left: -45px;
+}
+
+.timelineItem:nth-child(even) .achievementDot {
+  right: -45px;
+}
+
+.achievementText {
+  color: var(--gray);
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+/* Partners Section */
+.partnersSection {
+  padding: 6rem 2rem;
+  background: var(--white);
+}
+
+.partnersGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2.5rem;
+}
+
+.partnerLogo {
+  background: var(--light-gray);
+  border-radius: 12px;
+  padding: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+  border: 2px solid var(--light-green);
+  transition: all 0.3s ease;
+}
+
+.partnerLogo:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary-green);
+  background: var(--light-green);
+  box-shadow: 0 10px 30px rgba(15, 104, 57, 0.1);
+}
+
+.logoPlaceholder {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--dark-green);
+  text-align: center;
+}
+
+/* CTA Section */
+.ctaSection {
+  padding: 6rem 2rem;
+  background: linear-gradient(
+    135deg,
+    var(--primary-green) 0%,
+    var(--dark-green) 100%
+  );
+}
+
+.ctaCard {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--white);
+  border-radius: 20px;
+  padding: 4rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.ctaContent {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.ctaTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--dark-green);
+  margin-bottom: 1.5rem;
+}
+
+.ctaText {
+  font-size: 1.3rem;
+  color: var(--gray);
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryButton,
+.secondaryButton {
+  padding: 1.125rem 2.5rem;
+  border: none;
+  border-radius: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 220px;
+  justify-content: center;
+}
+
+.primaryButton {
+  background: var(--primary-green);
+  color: var(--white);
+  box-shadow: 0 10px 30px rgba(15, 104, 57, 0.3);
+}
+
+.primaryButton:hover {
+  background: var(--dark-green);
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(15, 104, 57, 0.4);
+}
+
+.secondaryButton {
+  background: var(--white);
+  color: var(--primary-green);
+  border: 2px solid var(--primary-green);
+}
+
+.secondaryButton:hover {
+  background: var(--light-green);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(15, 104, 57, 0.2);
+}
+
+.buttonArrow {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.primaryButton:hover .buttonArrow {
+  transform: translateX(4px);
+}
+
+.secondaryButton:hover .buttonArrow {
+  transform: translate(3px, -3px);
+}
+
+.ctaPattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.05;
+}
+
+.patternLine {
+  position: absolute;
+  background: var(--primary-green);
+  border-radius: 2px;
+}
+
+.patternLine:nth-child(1) {
+  width: 100%;
+  height: 2px;
+  top: 20%;
+}
+
+.patternLine:nth-child(2) {
+  width: 100%;
+  height: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.patternLine:nth-child(3) {
+  width: 100%;
+  height: 2px;
+  bottom: 20%;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .heroTitle {
+    font-size: 3rem;
+  }
+
+  .missionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .workTimeline::before,
+  .timelineContainer::before {
+    left: 40px;
+  }
+
+  .timelineItem {
+    flex-direction: row !important;
+    margin-left: 80px;
+  }
+
+  .timelineIcon {
+    left: 40px;
+  }
+
+  .timelineContent,
+  .timelineAchievement {
+    width: 100%;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .timelineYear {
+    position: static;
+    transform: none;
+    margin-bottom: 1rem;
+  }
+
+  .achievementDot {
+    left: -30px !important;
+    right: auto !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    padding: 3rem 1.5rem;
+  }
+
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.2rem;
+  }
+
+  .heroStats {
+    gap: 2rem;
+  }
+
+  .statNumber {
+    font-size: 2.5rem;
+  }
+
+  .sectionTitle {
+    font-size: 2.2rem;
+  }
+
+  .missionCard,
+  .visionCard {
+    padding: 2rem;
+  }
+
+  .partnersGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ctaCard {
+    padding: 3rem 2rem;
+  }
+
+  .ctaTitle {
+    font-size: 2.2rem;
+  }
+
+  .ctaButtons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.1rem;
+  }
+
+  .partnersGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sectionTitle {
+    font-size: 1.8rem;
+  }
+
+  .cardTitle {
+    font-size: 1.8rem;
+  }
+
+  .ctaTitle {
+    font-size: 1.8rem;
+  }
+
+  .logoPlaceholder {
+    font-size: 1.2rem;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .patternCircle,
+  .redDot,
+  .timelineIcon,
+  .partnerLogo,
+  .primaryButton,
+  .secondaryButton {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .partnerLogo:hover,
+  .primaryButton:hover,
+  .secondaryButton:hover {
+    transform: none !important;
+  }
+
+  .buttonArrow {
+    transition: none !important;
+  }
+}
