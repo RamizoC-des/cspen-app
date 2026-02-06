@@ -1,4 +1,4 @@
-# React + Vite
+#CSPEN app acts as a quick reference point to public participation activities. 
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
